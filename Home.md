@@ -15,18 +15,19 @@ This jar application is designed to run on a Windows OS and has not yet been tes
 ### How to use the app
 1. You will notice there are a few fields and buttons
 2. On the right hand side is the votes list where all of the options are shown with a comma then the number of votes
-3.  * For Preset Lists use the following
-3.  * Click the preset button corresponding to the list you saved in the toml
-3.  * Enter the poll duration (in seconds) in the Duration field
-3.  * Click Start and let your viewers vote.
-3.  * Once the poll has ended the Winning option will be shown to you
 
-4.  * For Custom Lists use the following
-4.  * Type the name of the option in the Name field and click on Add Option
-4.  * Repeat for each of the remaining options
-4.  * Enter the poll duration (in seconds) in the Duration field.
-4.  * Click start and let your viewers vote.
-4.  * Once the poll has ended the Winning option will be shown to you.
+**For Preset Lists use the following**
+* Click the preset button corresponding to the list you saved in the toml
+* Enter the poll duration (in seconds) in the Duration field
+* Click Start and let your viewers vote.
+* Once the poll has ended the Winning option will be shown to you
+
+**For Custom Lists use the following**
+* Type the name of the option in the Name field and click on Add Option
+* Repeat for each of the remaining options
+* Enter the poll duration (in seconds) in the Duration field.
+* Click start and let your viewers vote.
+* Once the poll has ended the Winning option will be shown to you.
 
 I sincerely hope you enjoy and are able to make use of this simple app.
 Multicoder
