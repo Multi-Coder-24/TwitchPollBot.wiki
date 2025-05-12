@@ -1,0 +1,34 @@
+# TwitchPollBot by Multicoder
+## Release Version: 1.0.0
+This jar application is designed to run on a Windows OS and has not yet been tested on other Operating systems.
+### How to setup the app
+* When you first launch the app, it will send a message in the console window letting you know that the config file has been created.
+* You will need to edit the config file which is saved in your user home folder as pollbot.toml, eg C:\\Users\\samplename\\pollbot.toml
+* _ Please note: Because this app sends a ready message in the chat please ensure you have both chat:read and chat:edit scopes selected when obtaining your client ID
+  and Access Token._
+* Copy both your Access Token and Client ID, open the toml file and change the username to be equal to your username in all lowercase
+* Paste your client ID in the ClientID field and then paste your Access Token in the ClientSecret field.
+* **DO NOT CHANGE THE VERSION FIELD AS THIS WILL CAUSE THE APP TO BREAK**
+* You can now change the presets to be whatever you wish. Make sure you keep each entry seperated by a single comma only.
+* Save the toml file and then re-launch the app using the launcher.cmd file
+
+### How to use the app
+1. You will notice there are a few fields and buttons
+2. On the right hand side is the votes list where all of the options are shown with a comma then the number of votes
+3.  * For Preset Lists use the following
+3.  * Click the preset button corresponding to the list you saved in the toml
+3.  * Enter the poll duration (in seconds) in the Duration field
+3.  * Click Start and let your viewers vote.
+3.  * Once the poll has ended the Winning option will be shown to you
+
+4.  * For Custom Lists use the following
+4.  * Type the name of the option in the Name field and click on Add Option
+4.  * Repeat for each of the remaining options
+4.  * Enter the poll duration (in seconds) in the Duration field.
+4.  * Click start and let your viewers vote.
+4.  * Once the poll has ended the Winning option will be shown to you.
+
+I sincerely hope you enjoy and are able to make use of this simple app.
+Multicoder
+  
+
