@@ -1,5 +1,5 @@
 # TwitchPollBot by Multicoder
-## Release Version: 1.1.0
+## Release Version: 1.2.0
 This jar application is designed to run on a Windows OS and has not yet been tested on other Operating systems.
 ### How to setup the app
 * When you first launch the app, it will send a message in the console window letting you know that the config file has been created.
