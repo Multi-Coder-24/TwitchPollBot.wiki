@@ -1,5 +1,5 @@
 # TwitchPollBot by Multicoder
-## Release Version: 1.2.0
+## Release Version: 1.3.0
 This jar application is designed to run on a Windows OS and has not yet been tested on other Operating systems.
 ### How to setup the app
 * When you first launch the app, it will send a message in the console window letting you know that the config file has been created.
@@ -28,6 +28,11 @@ This jar application is designed to run on a Windows OS and has not yet been tes
 * Enter the poll duration (in seconds) in the Duration field.
 * Click start and let your viewers vote.
 * Once the poll has ended the Winning option will be shown to you.
+
+**To Use The RNG Function**
+* Enter The Maximum Number in the To Field.
+* Click Generate Random
+* The Random Number will be displayed in a pop-up
 
 I sincerely hope you enjoy and are able to make use of this simple app.
 Multicoder
