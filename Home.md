@@ -1,9 +1,11 @@
 # TwitchPollBot by Multicoder
-## Release Version: 2.0.0
-This jar application is designed to run on a Windows OS and has not yet been tested on other Operating systems.
+## Release Version: 3.0.0
+You will need to extract the zip file to a folder on your PC
 ### How to setup the app
+* Extract the zip file into a folder of your choice
+* To launch the app you need to open the bin folder and run TwitchPollBot either using the .bat or in your shell like a .sh file
 * When you first launch the app, it will send a message in the console window letting you know that the config file has been created.
-* You will need to edit the config file which is saved in your user home folder as pollbot.toml, eg C:\\Users\\samplename\\pollbot.toml
+* You will need to edit the config file which is saved in your user home folder as pollbot.toml
 
 _Please note: Because this app sends messages in the chat please ensure you have both chat:read and chat:edit scopes selected when obtaining your client ID
   and Access Token._
@@ -12,7 +14,7 @@ _Please note: Because this app sends messages in the chat please ensure you have
 * You can change the votePrefix to be whatever you wish.
 * **DO NOT CHANGE THE VERSION FIELD AS THIS WILL CAUSE THE APP TO BREAK**
 * You can now change the presets to be whatever you wish. Make sure you keep each entry seperated by a single comma only.
-* Save the toml file and then re-launch the app using the launcher.cmd file
+* Save the toml file and then re-launch the app using the .bat or in your shell
 
 ### How to use the app
 1. You will notice there are a few fields and buttons
