@@ -1,4 +1,5 @@
 # TwitchPollBot by Multicoder
+# Use https://github.com/Multi-Coder-24/TwitchPollBot/wiki/Home/fc5f30ec0598fb39ebb2ee3ef0563d80654e5428#release-version-200 as 3.0.0 Has errors
 ## Release Version: 3.0.0
 You will need to extract the zip file to a folder on your PC
 ### How to setup the app
