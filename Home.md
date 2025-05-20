@@ -1,10 +1,12 @@
 # TwitchPollBot by Multicoder
-# Use https://github.com/Multi-Coder-24/TwitchPollBot/wiki/Home/fc5f30ec0598fb39ebb2ee3ef0563d80654e5428#release-version-200 as 3.0.0 Has errors
-## Release Version: 3.0.0
+## Release Version: 3.1.0
 You will need to extract the zip file to a folder on your PC
+
 ### How to setup the app
 * Extract the zip file into a folder of your choice
 * To launch the app you need to open the bin folder and run TwitchPollBot either using the .bat or in your shell like a .sh file
+* When you launch the app it will run an update check to make sure you have the latest version, if it finds an update the app will download the zip file
+and place it into your user home folder. If there are no updates you will be told that the application is up to date
 * When you first launch the app, it will send a message in the console window letting you know that the config file has been created.
 * You will need to edit the config file which is saved in your user home folder as pollbot.toml
 
@@ -20,6 +22,7 @@ _Please note: Because this app sends messages in the chat please ensure you have
 ### How to use the app
 1. You will notice there are a few fields and buttons
 2. On the right hand side is the votes list where all of the options are shown with a comma then the number of votes
+3. We have added a Send Instruction Message button, This will send a message advising chat on how to vote
 
 **For Preset Lists use the following**
 * Click the preset button corresponding to the list you saved in the toml
