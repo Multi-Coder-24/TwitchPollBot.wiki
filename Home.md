@@ -1,5 +1,6 @@
 # TwitchPollBot by Multicoder
 ## Release Version: 3.1.0
+## **Version 4.0.0 Will be uploaded once the new setup wiki pages have been created. Version 3.1.0 Remains the current available build**
 You will need to extract the zip file to a folder on your PC
 
 ### How to setup the app
