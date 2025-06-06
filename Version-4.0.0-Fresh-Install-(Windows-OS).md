@@ -3,7 +3,7 @@ This page will act as a quick start guide for setting up the twitch poll bot fro
 **## Prerequisites**
 * Java 21 (JRE or JDK)
 * The distributed Zip file downloaded from [Releases](https://github.com/Multi-Coder-24/TwitchPollBot/releases)
-### Use the images to help you along
+Use the images to help you along
 
 ## Step 1
 Make sure you have the Zip downloaded in the downloads folder, It will look something like this
